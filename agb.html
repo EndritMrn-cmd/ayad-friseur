@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGB | Ayad Friseur & Beauty Freiburg</title>
+  <meta name="description" content="Allgemeine Geschäftsbedingungen von Ayad Friseur & Beauty Freiburg. Haarschnitte, Bartdesign & Beauty-Behandlungen in Freiburg Herdern." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://endritmrn-cmd.github.io/ayad-friseur/agb.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold:      #c9a96e;
+      --gold-light:#e8d5a3;
+      --gold-dark: #9a7840;
+      --black:     #0a0a0a;
+      --dark:      #111111;
+      --dark-card: #1a1a1a;
+      --border:    #2a2a2a;
+      --text:      #f0ede8;
+      --muted:     #888888;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans:    'Inter', system-ui, sans-serif;
+      --radius: 12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-sans); background: var(--black); color: var(--text); line-height: 1.65; }
+    a { color: var(--gold); text-decoration: none; transition: color .2s; }
+    a:hover { color: var(--gold-light); }
+
+    .navbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(10,10,10,.97);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      backdrop-filter: blur(20px);
+    }
+    .nav-inner {
+      max-width: 1180px; margin: 0 auto; padding: 0 24px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; color: var(--text); }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-size: 1.2rem; font-weight: 700;
+      color: var(--black);
+    }
+    .logo-name { font-family: var(--font-display); font-size: 1rem; font-weight: 600; }
+    .logo-sub { font-size: .6rem; letter-spacing: .15em; text-transform: uppercase; color: var(--gold); }
+    .nav-back {
+      font-size: .85rem; color: var(--muted);
+      display: flex; align-items: center; gap: 6px;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--text); }
+
+    .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+    .page-header {
+      padding: 64px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
+    .tag {
+      display: inline-block;
+      background: rgba(201,169,110,.12);
+      border: 1px solid rgba(201,169,110,.3);
+      color: var(--gold);
+      font-size: .72rem; font-weight: 600;
+      letter-spacing: .12em; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 100px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600; line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .lead { font-size: 1rem; color: var(--muted); }
+
+    .toc {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 32px;
+    }
+    .toc h2 {
+      font-family: var(--font-display);
+      font-size: 1rem; font-weight: 600;
+      color: var(--gold); margin-bottom: 16px;
+      letter-spacing: .06em; text-transform: uppercase;
+      font-size: .8rem;
+    }
+    .toc ol {
+      list-style: none; counter-reset: toc-counter;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .toc ol li { counter-increment: toc-counter; }
+    .toc ol li a {
+      font-size: .875rem; color: var(--muted);
+      display: flex; align-items: center; gap: 10px;
+      transition: color .2s;
+    }
+    .toc ol li a::before {
+      content: '§ ' counter(toc-counter);
+      color: var(--gold); font-weight: 600;
+      font-size: .75rem; min-width: 32px;
+    }
+    .toc ol li a:hover { color: var(--text); }
+
+    .content { padding-bottom: 80px; }
+    .section-block {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 24px;
+      scroll-margin-top: 80px;
+    }
+    .section-block h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem; font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-block h3 {
+      font-size: .9rem; font-weight: 600;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+    .section-block p {
+      font-size: .9rem; color: var(--muted);
+      line-height: 1.8; margin-bottom: 12px;
+    }
+    .section-block p:last-child { margin-bottom: 0; }
+    .section-block ol, .section-block ul {
+      margin: 10px 0 12px 4px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .section-block ol { list-style: decimal; padding-left: 20px; }
+    .section-block ul { list-style: none; }
+    .section-block ul li {
+      font-size: .9rem; color: var(--muted);
+      line-height: 1.7; padding-left: 16px; position: relative;
+    }
+    .section-block ul li::before {
+      content: '–'; position: absolute; left: 0; color: var(--gold);
+    }
+    .section-block ol li {
+      font-size: .9rem; color: var(--muted); line-height: 1.7;
+    }
+
+    .highlight-box {
+      background: rgba(201,169,110,.06);
+      border: 1px solid rgba(201,169,110,.2);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    .highlight-box p { font-size: .875rem; color: rgba(240,237,232,.8); margin: 0; }
+
+    .footer {
+      background: var(--dark-card);
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+    }
+    .footer p { font-size: .8rem; color: var(--muted); }
+    .footer a { color: var(--muted); }
+    .footer a:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      .section-block { padding: 24px 20px; }
+      .toc { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Hauptnavigation">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="Zurück zur Startseite">
+        <div class="logo-icon" aria-hidden="true">A</div>
+        <div>
+          <div class="logo-name">Ayad Friseur & Beauty</div>
+          <div class="logo-sub">Freiburg · Herdern</div>
+        </div>
+      </a>
+      <a href="index.html" class="nav-back" aria-label="Zur Startseite">
+        ← Zurück zur Startseite
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <div class="tag">Rechtliches</div>
+        <h1>Allgemeine Geschäftsbedingungen</h1>
+        <p class="lead">Ayad Friseur & Beauty · Rotlaubstraße 2 · 79106 Freiburg im Breisgau</p>
+      </div>
+
+      <div class="content">
+
+        <!-- Inhaltsverzeichnis -->
+        <nav class="toc" aria-label="Inhaltsverzeichnis">
+          <h2>Inhaltsverzeichnis</h2>
+          <ol>
+            <li><a href="#s1">Geltungsbereich</a></li>
+            <li><a href="#s2">Leistungserbringung & Terminvereinbarung</a></li>
+            <li><a href="#s3">Preise und Zahlung</a></li>
+            <li><a href="#s4">Stornierung und Nichterscheinen</a></li>
+            <li><a href="#s5">Pflichten des Kunden</a></li>
+            <li><a href="#s6">Haftung und Gewährleistung</a></li>
+            <li><a href="#s7">Datenschutz</a></li>
+            <li><a href="#s8">Hausrecht</a></li>
+            <li><a href="#s9">Schlussbestimmungen</a></li>
+          </ol>
+        </nav>
+
+        <!-- §1 -->
+        <div class="section-block" id="s1">
+          <h2>§ 1 Geltungsbereich</h2>
+          <p>
+            Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Dienstleistungen, die von
+            <strong style="color:var(--text);">Ayad Friseur & Beauty</strong>,
+            Rotlaubstraße 2, 79106 Freiburg im Breisgau (nachfolgend „Salon" oder „wir"), gegenüber
+            Kunden (nachfolgend „Kunde" oder „Sie") erbracht werden.
+          </p>
+          <p>
+            Mit der Inanspruchnahme unserer Leistungen – ob mit oder ohne Terminvereinbarung –
+            erkennen Sie diese AGB an. Abweichende Bedingungen des Kunden haben keine Gültigkeit,
+            sofern wir diesen nicht ausdrücklich schriftlich zugestimmt haben.
+          </p>
+        </div>
+
+        <!-- §2 -->
+        <div class="section-block" id="s2">
+          <h2>§ 2 Leistungserbringung & Terminvereinbarung</h2>
+          <h3>2.1 Leistungsangebot</h3>
+          <p>
+            Wir bieten folgende Dienstleistungen an:
+          </p>
+          <ul>
+            <li>Haarschnitte für Damen und Herren</li>
+            <li>Bartdesign und Bartpflege</li>
+            <li>Nassrasur mit Dampfbehandlung</li>
+            <li>Augenbrauenpflege und -färben</li>
+            <li>Gesichtsreinigung und -pflege</li>
+            <li>Waxing</li>
+            <li>Maniküre</li>
+          </ul>
+          <p>
+            Änderungen des Leistungsangebots behalten wir uns vor. Das aktuelle Angebot kann
+            vor Ort oder telefonisch erfragt werden.
+          </p>
+          <h3>2.2 Terminvereinbarung</h3>
+          <p>
+            Termine können telefonisch unter <a href="tel:+4976142961226">0761 42961226</a> vereinbart werden.
+            Walk-in-Kunden (ohne Voranmeldung) sind willkommen, soweit freie Kapazitäten vorhanden sind.
+            Wir behalten uns vor, bei hoher Auslastung Walk-in-Kunden auf einen späteren Zeitpunkt zu verweisen.
+          </p>
+          <h3>2.3 Öffnungszeiten</h3>
+          <p>
+            Unsere regulären Öffnungszeiten sind Montag bis Samstag, 09:00 bis 19:00 Uhr.
+            Sonntags und an gesetzlichen Feiertagen ist der Salon geschlossen.
+            Abweichende Öffnungszeiten (z. B. an Feiertagen) werden rechtzeitig bekannt gegeben.
+          </p>
+        </div>
+
+        <!-- §3 -->
+        <div class="section-block" id="s3">
+          <h2>§ 3 Preise und Zahlung</h2>
+          <h3>3.1 Preise</h3>
+          <p>
+            Es gelten die im Salon ausgehängten oder auf Nachfrage mitgeteilten Preise. Alle Preise
+            sind Endpreise inklusive der gesetzlichen Mehrwertsteuer. Wir behalten uns vor, unsere
+            Preise anzupassen. Die zum Zeitpunkt des Termins gültigen Preise sind maßgeblich.
+          </p>
+          <h3>3.2 Zahlung</h3>
+          <p>
+            Die Vergütung für erbrachte Leistungen ist unmittelbar nach Leistungserbringung fällig
+            und vor Ort zu begleichen. Wir akzeptieren folgende Zahlungsmittel:
+          </p>
+          <ul>
+            <li>Barzahlung (EUR)</li>
+            <li>Kartenzahlung (EC-Karte / Girokarte)</li>
+          </ul>
+          <p>
+            Sofern keine ausreichenden Zahlungsmittel vorhanden sind, sind wir berechtigt, die
+            Leistung zu verweigern oder auf andere Zahlungsmodalitäten zu bestehen.
+          </p>
+          <h3>3.3 Reklamationen</h3>
+          <p>
+            Bei Unzufriedenheit mit einer erbrachten Leistung bitten wir Sie, dies unverzüglich
+            und noch im Salon zu melden, damit wir ggf. nachbessern können. Nachträglich geltend
+            gemachte Mängel können nur berücksichtigt werden, sofern sie offensichtlich auf unsere
+            Leistung zurückzuführen sind.
+          </p>
+        </div>
+
+        <!-- §4 -->
+        <div class="section-block" id="s4">
+          <h2>§ 4 Stornierung und Nichterscheinen</h2>
+          <h3>4.1 Stornierung durch den Kunden</h3>
+          <p>
+            Vereinbarte Termine bitten wir spätestens <strong style="color:var(--text);">24 Stunden vor dem vereinbarten Termin</strong>
+            telefonisch abzusagen. So ermöglichen Sie uns, den Termin anderweitig zu vergeben.
+          </p>
+          <h3>4.2 Nichterscheinen (No-Show)</h3>
+          <p>
+            Bei Nichterscheinen ohne vorherige Absage behalten wir uns vor, bei zukünftigen Terminen
+            eine Vorauszahlung oder einen Aufschlag zu verlangen. Bei wiederholtem Nichterscheinen
+            können wir die Terminvergabe für den betreffenden Kunden einschränken.
+          </p>
+          <div class="highlight-box">
+            <p>
+              💬 Für kurzfristige Absagen genügt ein kurzer Anruf unter <a href="tel:+4976142961226">0761 42961226</a>.
+              Wir sind flexibel und finden gemeinsam einen neuen Termin.
+            </p>
+          </div>
+          <h3>4.3 Stornierung durch den Salon</h3>
+          <p>
+            Im Falle unvorhergesehener Ereignisse (z. B. Krankheit, höhere Gewalt) behalten wir uns vor,
+            vereinbarte Termine kurzfristig abzusagen. In diesem Fall werden wir Sie schnellstmöglich
+            informieren und einen Ersatztermin anbieten.
+          </p>
+        </div>
+
+        <!-- §5 -->
+        <div class="section-block" id="s5">
+          <h2>§ 5 Pflichten des Kunden</h2>
+          <ol>
+            <li>Der Kunde ist verpflichtet, uns vor der Dienstleistung auf bekannte Allergien, Hauterkrankungen, Unverträglichkeiten oder andere relevante gesundheitliche Einschränkungen hinzuweisen.</li>
+            <li>Kinder unter 12 Jahren dürfen den Salon nur in Begleitung einer erziehungsberechtigten Person besuchen.</li>
+            <li>Im Salon gelten die allgemeinen Hygienevorschriften. Kunden mit sichtbaren Infektionskrankheiten können zur Wahrung der Gesundheit unserer Mitarbeiter und anderer Kunden auf einen späteren Zeitpunkt verwiesen werden.</li>
+            <li>Der Kunde ist für die genaue und vollständige Kommunikation seiner Wünsche verantwortlich. Missverständnisse, die auf unklare Angaben zurückzuführen sind, begründen keinen Anspruch auf kostenlose Nachbesserung.</li>
+            <li>Das Mitbringen von Speisen und Getränken in den Salon ist nur nach vorheriger Absprache gestattet.</li>
+          </ol>
+        </div>
+
+        <!-- §6 -->
+        <div class="section-block" id="s6">
+          <h2>§ 6 Haftung und Gewährleistung</h2>
+          <h3>6.1 Haftungsbeschränkung</h3>
+          <p>
+            Wir haften nur für Schäden, die auf Vorsatz oder grober Fahrlässigkeit unsererseits beruhen.
+            Bei leichter Fahrlässigkeit haften wir nur bei der Verletzung wesentlicher Vertragspflichten
+            (Kardinalpflichten) sowie bei Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit.
+          </p>
+          <h3>6.2 Haftung für Wertsachen</h3>
+          <p>
+            Wir übernehmen keine Haftung für Verlust, Beschädigung oder Diebstahl von Gegenständen,
+            die Kunden in den Salon mitbringen. Wertsachen sollten nicht unbeaufsichtigt gelassen werden.
+          </p>
+          <h3>6.3 Haarpflege und Eigenverantwortung</h3>
+          <p>
+            Wir empfehlen, vor chemischen Behandlungen (z. B. Färben, Blondieren) einen Allergietest
+            durchzuführen. Behandlungen auf ausdrücklichen Wunsch des Kunden entgegen unserer fachlichen
+            Empfehlung erfolgen auf eigene Verantwortung des Kunden.
+          </p>
+        </div>
+
+        <!-- §7 -->
+        <div class="section-block" id="s7">
+          <h2>§ 7 Datenschutz</h2>
+          <p>
+            Wir erheben und verarbeiten personenbezogene Daten (z. B. Name, Telefonnummer) nur soweit
+            dies zur Erfüllung unserer vertraglichen Pflichten und zur Terminverwaltung erforderlich ist.
+          </p>
+          <p>
+            Die Daten werden nicht an Dritte weitergegeben und nach Ablauf der gesetzlichen
+            Aufbewahrungsfristen gelöscht. Näheres entnehmen Sie bitte unserer
+            Datenschutzerklärung, die auf Anfrage im Salon einsehbar ist.
+          </p>
+          <p>
+            Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der
+            Verarbeitung Ihrer personenbezogenen Daten sowie auf Datenübertragbarkeit.
+            Beschwerden können an die zuständige Aufsichtsbehörde gerichtet werden:
+            <em>Landesbeauftragter für den Datenschutz und die Informationsfreiheit Baden-Württemberg.</em>
+          </p>
+        </div>
+
+        <!-- §8 -->
+        <div class="section-block" id="s8">
+          <h2>§ 8 Hausrecht</h2>
+          <p>
+            Wir üben in unseren Räumlichkeiten das Hausrecht aus. Personen, die gegen die Hausordnung
+            verstoßen, andere Kunden oder Mitarbeiter belästigen oder beleidigen, können des Salons
+            verwiesen werden. In diesem Fall besteht kein Anspruch auf Erstattung bereits bezahlter
+            Leistungen für nicht erbrachte Teilleistungen infolge des Hausverbots.
+          </p>
+          <p>
+            Fotografieren und Filmen im Salon ist nur nach ausdrücklicher Genehmigung durch die
+            Salonleitung gestattet, sofern dabei andere Kunden oder Mitarbeiter erkennbar sind.
+          </p>
+        </div>
+
+        <!-- §9 -->
+        <div class="section-block" id="s9">
+          <h2>§ 9 Schlussbestimmungen</h2>
+          <h3>9.1 Anwendbares Recht</h3>
+          <p>
+            Es gilt das Recht der Bundesrepublik Deutschland. Erfüllungsort und Gerichtsstand ist,
+            soweit gesetzlich zulässig, Freiburg im Breisgau.
+          </p>
+          <h3>9.2 Salvatorische Klausel</h3>
+          <p>
+            Sollten einzelne Bestimmungen dieser AGB unwirksam oder undurchführbar sein oder werden,
+            bleibt die Wirksamkeit der übrigen Bestimmungen davon unberührt. Die unwirksame oder
+            undurchführbare Bestimmung wird durch eine wirksame Regelung ersetzt, die dem
+            wirtschaftlichen Zweck der unwirksamen Bestimmung möglichst nahekommt.
+          </p>
+          <h3>9.3 Änderungen der AGB</h3>
+          <p>
+            Wir behalten uns vor, diese AGB jederzeit zu ändern. Die jeweils aktuelle Fassung gilt
+            für alle Leistungen ab dem Datum ihrer Veröffentlichung. Die aktuelle Fassung ist im
+            Salon einsehbar und auf unserer Website abrufbar.
+          </p>
+          <div class="highlight-box">
+            <p style="font-size:.85rem; color:var(--muted);">
+              Stand: Mai 2025 · Ayad Friseur & Beauty · Rotlaubstraße 2 · 79106 Freiburg im Breisgau ·
+              <a href="tel:+4976142961226">0761 42961226</a>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p>
+        © 2025 Ayad Friseur & Beauty, Freiburg im Breisgau ·
+        <a href="index.html">Startseite</a> ·
+        <a href="impressum.html">Impressum</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
